@@ -10,3 +10,6 @@ ads-output/
 node_modules/
 .DS_Store
 Thumbs.db
+
+__pycache__/
+*.pyc
