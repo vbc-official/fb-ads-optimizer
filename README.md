@@ -1,4 +1,4 @@
-# FB Ads Optimizer — Auto-Set & Tối ưu Quảng cáo Meta Ads (API v24.0)
+# FB Ads Optimizer - Auto-Set & Tối ưu Quảng cáo Meta Ads (API v24.0)
 
 Bộ công cụ dòng lệnh (Node.js 18+ thuần, không phụ thuộc thư viện ngoài) và AI Skill (`SKILL.md`) hỗ trợ **tự động thiết lập cấu trúc chiến dịch (Auto-Set Ads)** và **chẩn đoán, tối ưu ngân sách quảng cáo Facebook/Meta Ads** theo chuẩn **Meta Marketing API v24.0 (ODAX)** cùng khung pháp lý quảng cáo Việt Nam năm **2026**.
 
