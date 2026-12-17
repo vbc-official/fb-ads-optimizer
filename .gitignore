@@ -1,0 +1,12 @@
+# Token, secret & dữ liệu quảng cáo thật
+.env
+.env.*
+*token*
+*secret*
+campaign-live*.json
+ads-output/
+*insights-live*.csv
+*leads*.csv
+node_modules/
+.DS_Store
+Thumbs.db

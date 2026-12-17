@@ -1,0 +1,18 @@
+{
+  "name": "fb-ads-optimizer",
+  "displayName": "Tự động Set Camp & Tối ưu Quảng cáo Facebook/Meta Ads (API v24.0)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cộng đồng Doanh nghiệp Việt Nam",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fb-ads-optimizer",
+  "homepage": "https://github.com/vbc-official/fb-ads-optimizer",
+  "description": "Bộ công cụ và AI Skill hỗ trợ tự động lên cấu trúc chiến dịch Facebook/Meta Ads (Marketing API v24.0 ODAX), bảo vệ ngân sách an toàn (VND offset=1, mặc định PAUSED & dry-run), phân tích tối ưu CPA/ROAS/Creative Fatigue, chuẩn hóa Conversions API (CAPI) và tuân thủ Luật Quảng cáo 75/2025/QH15.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Lên cấu trúc chiến dịch Facebook Ads tự động (Auto-Set) ở trạng thái PAUSED và kiểm tra lỗi chính sách",
+    "Phân tích báo cáo Ads Manager để tắt nhóm lỗ, xử lý bão hòa creative và tăng 20% ngân sách nhóm thắng",
+    "Tạo payload Conversions API (CAPI) chuẩn hóa SĐT/Email băm SHA-256 chống trùng Pixel"
+  ]
+}

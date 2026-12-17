@@ -1,0 +1,56 @@
+{
+  "campaignName": "SALES_MayLocKhongKhi_Purchase_20261217",
+  "objective": "OUTCOME_SALES",
+  "currency": "VND",
+  "safetyMaxDailyBudget": 2000000,
+  "specialAdCategories": [],
+  "pageId": "100000000000001",
+  "pixelId": "200000000000002",
+  "destinationUrl": "https://minhanh-demo.example.vn/san-pham/may-loc-khong-khi",
+  "adSets": [
+    {
+      "name": "Broad_VN_25-45_AutoPlacement",
+      "dailyBudget": 300000,
+      "optimizationGoal": "OFFSITE_CONVERSIONS",
+      "destinationType": "WEBSITE",
+      "customEventType": "PURCHASE",
+      "targeting": {
+        "geo_locations": { "countries": ["VN"] },
+        "age_min": 25,
+        "age_max": 45
+      },
+      "ads": [
+        {
+          "name": "Video_HookLocBuiMin_V01",
+          "creativeType": "LINK",
+          "primaryText": "Giải pháp lọc bụi mịn PM2.5 cho phòng ngủ gia đình, vận hành êm ái ban đêm và tiết kiệm điện năng.",
+          "headline": "Ưu đãi 20% Máy lọc không khí thế hệ mới",
+          "description": "Bảo hành chính hãng 24 tháng — Miễn phí giao lắp",
+          "callToAction": "SHOP_NOW"
+        }
+      ]
+    },
+    {
+      "name": "Interest_NoiThatGiaDinh_25-50",
+      "dailyBudget": 300000,
+      "optimizationGoal": "OFFSITE_CONVERSIONS",
+      "destinationType": "WEBSITE",
+      "customEventType": "PURCHASE",
+      "targeting": {
+        "geo_locations": { "countries": ["VN"] },
+        "age_min": 25,
+        "age_max": 50
+      },
+      "ads": [
+        {
+          "name": "Image_SoSanhLoiLoc_V02",
+          "creativeType": "LINK",
+          "primaryText": "Không gian sống trong lành hơn mỗi ngày với màng lọc HEPA 3 lớp chuẩn quốc tế.",
+          "headline": "Đặt mua ngay — Giao nhanh toàn quốc",
+          "description": "Kiểm tra hàng trước khi thanh toán",
+          "callToAction": "LEARN_MORE"
+        }
+      ]
+    }
+  ]
+}
