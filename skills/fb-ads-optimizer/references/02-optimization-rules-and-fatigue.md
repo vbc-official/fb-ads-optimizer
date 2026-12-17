@@ -3,9 +3,9 @@
 ## 1. Chỉ số Chẩn đoán Phễu Sáng tạo (Creative Funnel)
 | Chỉ số | Công thức | Ngưỡng tham chiếu | Ý nghĩa khi thấp |
 | :--- | :--- | :---: | :--- |
-| **Hook Rate** | `3s Video Views / Impressions` | **`≥ 25% – 30%`** | 3 giây đầu video / ảnh bìa không giữ chân được người xem. |
-| **Hold Rate** | `ThruPlay / 3s Video Views` | **`≥ 20% – 25%`** | Phần thân nội dung lan man, thiếu chứng cứ/lợi ích thuyết phục. |
-| **Link CTR** | `Inline Link Clicks / Impressions` | **`≥ 1,2% – 1,5%`** | Lời kêu gọi hành động (CTA) hoặc ưu đãi chưa đủ hấp dẫn. |
+| **Hook Rate** | `3s Video Views / Impressions` | **`≥ 25% - 30%`** | 3 giây đầu video / ảnh bìa không giữ chân được người xem. |
+| **Hold Rate** | `ThruPlay / 3s Video Views` | **`≥ 20% - 25%`** | Phần thân nội dung lan man, thiếu chứng cứ/lợi ích thuyết phục. |
+| **Link CTR** | `Inline Link Clicks / Impressions` | **`≥ 1,2% - 1,5%`** | Lời kêu gọi hành động (CTA) hoặc ưu đãi chưa đủ hấp dẫn. |
 | **Frequency** | `Impressions / Reach` (7 ngày) | **`< 2,5`** (Retarget `< 4,0`) | Vượt ngưỡng này kèm CTR giảm là dấu hiệu **bão hòa Creative**. |
 
 ---
@@ -24,14 +24,14 @@
 
 3. **`SCALE_BUDGET` (Tăng ngân sách an toàn `+20%`):**
    - *Điều kiện:* Có ít nhất `3` chuyển đổi trong kỳ đánh giá, `CPA ≤ 0,85 × CPA mục tiêu` (hoặc `ROAS ≥ 1,2 × ROAS mục tiêu`), và `Frequency < 2,5`.
-   - *Hành động:* Tăng `daily_budget` tối đa **`+20%` đến `+25%`** mỗi `48–72 giờ`. Nếu muốn nhân gấp 3–5 lần, hãy nhân bản (duplicate) sang chiến dịch mới thay vì tăng đột ngột trên nhóm đang chạy.
+   - *Hành động:* Tăng `daily_budget` tối đa **`+20%` đến `+25%`** mỗi `48-72 giờ`. Nếu muốn nhân gấp 3-5 lần, hãy nhân bản (duplicate) sang chiến dịch mới thay vì tăng đột ngột trên nhóm đang chạy.
 
 4. **`REFRESH_CREATIVE_FATIGUE` (Làm mới Creative chống bão hòa):**
    - *Điều kiện:* `Frequency ≥ 2,5` (hoặc `≥ 4,0` với tệp remarketing) kèm `Link CTR < 1,0%` hoặc `CPA > 1,15 × CPA mục tiêu`.
-   - *Hành động:* Giữ nguyên tệp đối tượng thắng, sản xuất `2–3` biến thể Hook 3 giây đầu mới và tắt mẫu cũ đã bão hòa.
+   - *Hành động:* Giữ nguyên tệp đối tượng thắng, sản xuất `2-3` biến thể Hook 3 giây đầu mới và tắt mẫu cũ đã bão hòa.
 
 5. **`KEEP_STEADY` (Duy trì ổn định):**
-   - *Điều kiện:* `CPA` và `ROAS` nằm trong vùng mục tiêu (`0,85× – 1,15×`).
+   - *Điều kiện:* `CPA` và `ROAS` nằm trong vùng mục tiêu (`0,85× - 1,15×`).
    - *Hành động:* Giữ nguyên ngân sách, tiếp tục theo dõi.
 
 ---

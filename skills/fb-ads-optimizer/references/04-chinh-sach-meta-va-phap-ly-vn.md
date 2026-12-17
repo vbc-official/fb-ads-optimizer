@@ -3,7 +3,7 @@
 ## 1. Các lỗi nội dung hay khiến Meta từ chối hoặc khóa TKQC
 - **Ám chỉ đặc điểm cá nhân:** Dùng từ *"Bạn đang bị béo bụng / rụng tóc / nợ xấu / thu nhập thấp..."* → Sửa sang góc nhìn trung tính: *"Giải pháp hỗ trợ vóc dáng / quản lý tài chính..."*.
 - **Cam kết tuyệt đối / phóng đại:** *"Cam kết khỏi 100%"*, *"Chữa dứt điểm"*, *"Tăng thu nhập x10 sau 7 ngày"*, *"Nhanh nhất / Tốt nhất số 1"* không có căn cứ kiểm chứng.
-- **Hình ảnh Before – After (Trước và Sau) nhạy cảm:** So sánh cơ thể, da liễu cận cảnh.
+- **Hình ảnh Before - After (Trước và Sau) nhạy cảm:** So sánh cơ thể, da liễu cận cảnh.
 - **Trang đích (Landing Page) kém chất lượng:** Lỗi `404`, chuyển hướng đột ngột, thiếu thông tin doanh nghiệp và Chính sách bảo mật tại chân trang.
 
 ---

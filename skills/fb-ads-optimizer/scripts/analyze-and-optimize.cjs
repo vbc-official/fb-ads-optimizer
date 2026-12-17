@@ -112,14 +112,14 @@ function main() {
         : `CPA ${fmt(cpa)} vượt >1,5x mục tiêu (${fmt(targetCpa)}).`;
     } else if (freq >= 2.5 && (linkCtr < 1.0 || (cpa !== null && cpa > targetCpa * 1.15))) {
       action = "REFRESH_CREATIVE_FATIGUE";
-      reason = `Frequency ${freq.toFixed(2)} >= 2,5 kèm CTR ${linkCtr.toFixed(2)}% / CPA ${cpa ? fmt(cpa) : "N/A"} suy giảm — cần thay Hook mới.`;
+      reason = `Frequency ${freq.toFixed(2)} >= 2,5 kèm CTR ${linkCtr.toFixed(2)}% / CPA ${cpa ? fmt(cpa) : "N/A"} suy giảm - cần thay Hook mới.`;
     } else if (spend < targetCpa * 1.5 && conv < 3) {
       action = "WAIT_LEARNING_PHASE";
-      reason = `Chi tiêu mới đạt ${fmt(spend)} (< 1,5x CPA mục tiêu) — giữ nguyên để máy học.`;
+      reason = `Chi tiêu mới đạt ${fmt(spend)} (< 1,5x CPA mục tiêu) - giữ nguyên để máy học.`;
     } else if (conv >= 3 && cpa !== null && cpa <= targetCpa * 0.85 && freq < 2.5 && (targetRoas === 0 || (roas !== null && roas >= targetRoas * 1.2))) {
       action = "SCALE_BUDGET";
       newBudget = budget > 0 ? Math.round(budget * (1 + maxScalePct / 100)) : 0;
-      reason = `Đạt ${conv} chuyển đổi, CPA ${fmt(cpa)} <= 0,85x mục tiêu, Freq ${freq.toFixed(2)} — tăng tối đa +${maxScalePct}%.`;
+      reason = `Đạt ${conv} chuyển đổi, CPA ${fmt(cpa)} <= 0,85x mục tiêu, Freq ${freq.toFixed(2)} - tăng tối đa +${maxScalePct}%.`;
     }
 
     // Chẩn đoán nút thắt phễu Creative

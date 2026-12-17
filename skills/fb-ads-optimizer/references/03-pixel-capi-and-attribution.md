@@ -1,7 +1,7 @@
 # Pixel, Conversions API (CAPI) & Tối Ưu Tín Hiệu Chuyển Đổi
 
 ## 1. Chạy song song Browser Pixel + Server CAPI & Khử trùng (`Deduplication`)
-- Trình duyệt (đặc biệt iOS/Safari/AdBlock) thường làm thất thoát `20%–35%` sự kiện Browser Pixel. Cần gửi song song sự kiện từ máy chủ qua **Conversions API (CAPI)** tới `POST https://graph.facebook.com/v24.0/{PIXEL_ID}/events`.
+- Trình duyệt (đặc biệt iOS/Safari/AdBlock) thường làm thất thoát `20%-35%` sự kiện Browser Pixel. Cần gửi song song sự kiện từ máy chủ qua **Conversions API (CAPI)** tới `POST https://graph.facebook.com/v24.0/{PIXEL_ID}/events`.
 - **Quy tắc chống tính trùng 2 lần:** Cả Browser Pixel (`fbq('track', 'Purchase', ..., { eventID: 'ord_123' })`) và Server CAPI (`event_name: 'Purchase', event_id: 'ord_123'`) **bắt buộc phải gửi cùng một `event_id` duy nhất** trong vòng 48 giờ để Meta tự động gộp thành 1 chuyển đổi hợp lệ.
 
 ---

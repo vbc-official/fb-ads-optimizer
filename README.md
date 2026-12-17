@@ -57,4 +57,4 @@ node skills/fb-ads-optimizer/scripts/capi-payload-helper.cjs --event Purchase --
 ```
 
 ## Giấy phép
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.

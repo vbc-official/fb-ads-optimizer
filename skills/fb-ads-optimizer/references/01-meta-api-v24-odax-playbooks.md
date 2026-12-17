@@ -1,6 +1,6 @@
-# Meta Marketing API v24.0 — Mục tiêu ODAX & Cấu trúc Auto-Set
+# Meta Marketing API v24.0 - Mục tiêu ODAX & Cấu trúc Auto-Set
 
-## 1. Bảng ánh xạ 6 mục tiêu ODAX bắt buộc (`v22.0` – `v24.0`)
+## 1. Bảng ánh xạ 6 mục tiêu ODAX bắt buộc (`v22.0` - `v24.0`)
 Từ API `v22.0` đến `v24.0`, Meta bắt buộc dùng hệ thống **ODAX (Outcome-Driven Ad Experiences)**. Các mục tiêu cũ (`CONVERSIONS`, `MESSAGES`, `LINK_CLICKS`, `LEAD_GENERATION`, `PRODUCT_CATALOG_SALES`) bị từ chối với lỗi `400 Bad Request`.
 
 | Mục tiêu cũ (Đã bỏ) | Mục tiêu ODAX v24.0 (Bắt buộc) | Mục đích sử dụng chính |
@@ -16,7 +16,7 @@ Từ API `v22.0` đến `v24.0`, Meta bắt buộc dùng hệ thống **ODAX (Ou
 
 ## 2. 03 Playbook Cấu trúc Chiến dịch Phổ biến tại Việt Nam
 
-### Playbook A — Click-to-Messenger (Thu Tin Nhắn Chốt Đơn)
+### Playbook A - Click-to-Messenger (Thu Tin Nhắn Chốt Đơn)
 - **Campaign:** `objective: "OUTCOME_ENGAGEMENT"`, `special_ad_categories: []`, `status: "PAUSED"`
 - **Ad Set:**
   - `optimization_goal: "CONVERSATIONS"`
@@ -24,7 +24,7 @@ Từ API `v22.0` đến `v24.0`, Meta bắt buộc dùng hệ thống **ODAX (Ou
   - `destination_type: "MESSENGER"`
   - `promoted_object: { "page_id": "<PAGE_ID>" }`
 
-### Playbook B — Chuyển đổi Website / TMĐT (`OUTCOME_SALES` & Advantage+)
+### Playbook B - Chuyển đổi Website / TMĐT (`OUTCOME_SALES` & Advantage+)
 - **Campaign:** `objective: "OUTCOME_SALES"`, `buying_type: "AUCTION"`, `status: "PAUSED"`
 - **Ad Set:**
   - `optimization_goal: "OFFSITE_CONVERSIONS"`
@@ -32,7 +32,7 @@ Từ API `v22.0` đến `v24.0`, Meta bắt buộc dùng hệ thống **ODAX (Ou
   - `destination_type: "WEBSITE"`
   - `promoted_object: { "pixel_id": "<PIXEL_ID>", "custom_event_type": "PURCHASE" }`
 
-### Playbook C — Thu Lead B2B / Dịch vụ (`OUTCOME_LEADS`)
+### Playbook C - Thu Lead B2B / Dịch vụ (`OUTCOME_LEADS`)
 - **Campaign:** `objective: "OUTCOME_LEADS"`, `status: "PAUSED"`
 - **Ad Set:**
   - Instant Form trên Facebook: `destination_type: "ON_AD"`, `optimization_goal: "LEAD_GENERATION"`, `promoted_object: { "page_id": "<PAGE_ID>" }`
