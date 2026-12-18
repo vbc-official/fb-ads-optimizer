@@ -61,3 +61,6 @@ node skills/fb-ads-optimizer/scripts/capi-payload-helper.cjs --event Purchase --
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+
+## VBC AI Skills Ecosystem / Hệ sinh thái AI Skill VBC
+- Browse & install all **1,166+ VBC AI Skills** in one command via [vbc-skill-cli](https://github.com/vbc-official/vbc-skill-cli) (Tra cứu & cài đặt toàn bộ 1.166+ AI Skill VBC).
